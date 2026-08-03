@@ -1,0 +1,16 @@
+body{
+    background:#f5f5f5;
+}
+
+.card{
+    border:none;
+    border-radius:12px;
+}
+
+table td{
+    vertical-align:middle;
+}
+
+small{
+    font-size:13px;
+}
